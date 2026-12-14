@@ -1,18 +1,29 @@
 {
   "metadata": {
     "author": "lynxdarealest",
-    "description": "Extension làm bởi Lynx. Yêu cầu đăng nhập trước khi dùng: https://accounts.pixiv.net/login?lang=en"
+    "description": "Extensions cho VBook: Pixiv Novel và Tiểu Bạch TV."
   },
   "data": [
     {
       "name": "Pixiv Novel",
       "author": "lynxdarealest",
-      "path": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/pixiv/plugin.zip",
+      "path": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/pixiv-novel/plugin.zip",
       "version": 1,
       "source": "https://www.pixiv.net/novel",
-      "icon": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/pixiv/icon.png",
+      "icon": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/pixiv-novel/icon.png",
       "description": "Extension làm bởi Lynx. Yêu cầu đăng nhập trước khi dùng: https://accounts.pixiv.net/login?lang=en",
       "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Tiểu Bạch TV",
+      "author": "B",
+      "path": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/ti%E1%BB%83u%20b%E1%BA%A1ch%20tv/plugin.zip",
+      "version": 1,
+      "source": "https://hsex.men",
+      "icon": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/ti%E1%BB%83u%20b%E1%BA%A1ch%20tv/icon.png",
+      "description": "Tiểu Bạch TV video extension",
+      "type": "video",
       "locale": "zh_CN"
     }
   ]

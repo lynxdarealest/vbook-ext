@@ -1,9 +1,12 @@
 # vbook-ext
 
-Repo nay chua extension `Pixiv Novel` cho `VBook`.
+Repo này chứa các extension cho VBook:
 
-Them repo vao VBook bang file:
+- Pixiv Novel
+- Tiểu Bạch TV (`hsex.men`)
+
+Thêm repo vào VBook bằng file:
 
 - `https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/plugin.json`
 
-De dung `Bookmarks`, `Watchlist` va `bookmark tags`, dang nhap Pixiv trong browser noi bo cua app roi mo lai extension.
+Để dùng `Bookmarks`, `Watchlist` và `bookmark tags` trong Pixiv Novel, đăng nhập Pixiv trong browser nội bộ của app rồi mở lại extension.
