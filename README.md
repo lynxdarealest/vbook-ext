@@ -5,6 +5,7 @@ Repo này chứa các extension cho VBook:
 - Pixiv Novel
 - Tiểu Bạch TV (`hsex.men`)
 - 18mh (`18mh.net`)
+- AliceSW (`alicesw.com`)
 
 Thêm repo vào VBook bằng file:
 

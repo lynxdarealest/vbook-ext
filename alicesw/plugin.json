@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "alicesw",
+    "author": "lynxdarealest",
+    "version": 14,
+    "source": "https://www.alicesw.com",
+    "regexp": "^https?://(?:www\\.)?alicesw\\.com/books/\\d+/?$",
+    "description": "Đọc truyện trên AliceSW",
+    "locale": "zh_CN",
+    "language": "javascript",
+    "type": "chinese_novel",
+    "tag": "nsfw"
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "gen": "gen.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "page": "page.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  }
+}

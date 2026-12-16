@@ -1,7 +1,7 @@
 {
   "metadata": {
     "author": "lynxdarealest",
-    "description": "Extensions cho VBook: Pixiv Novel, Tiểu Bạch TV và 18mh."
+    "description": "Extensions cho VBook: Pixiv Novel, Tiểu Bạch TV, 18mh và AliceSW."
   },
   "data": [
     {
@@ -34,6 +34,18 @@
       "source": "https://18mh.net/novel",
       "icon": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/18mh/icon.png",
       "description": "Đọc truyện trên 18mh.net",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "alicesw",
+      "author": "lynxdarealest",
+      "path": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/alicesw/plugin.zip",
+      "version": 14,
+      "source": "https://www.alicesw.com",
+      "icon": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/alicesw/icon.png",
+      "description": "Đọc truyện trên AliceSW",
       "type": "chinese_novel",
       "locale": "zh_CN",
       "tag": "nsfw"
