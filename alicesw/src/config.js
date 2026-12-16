@@ -36,7 +36,9 @@ function getText(root, selector) {
 function apiData(response) {
     if (!response || !response.ok) return null;
     var json = response.json();
-    if (!json || json.code !== 0) return null;
+    if (!json) return null;
+    var code = parseInt(json.code, 10);
+    if (code !== 0 && code !== 200) return null;
     return json.data;
 }
 

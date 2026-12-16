@@ -2,7 +2,7 @@
   "metadata": {
     "name": "alicesw",
     "author": "lynxdarealest",
-    "version": 14,
+    "version": 15,
     "source": "https://www.alicesw.com",
     "regexp": "^https?://(?:www\\.)?alicesw\\.com/books/\\d+/?$",
     "description": "Đọc truyện trên AliceSW",
