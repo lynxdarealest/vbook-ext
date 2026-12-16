@@ -1,7 +1,7 @@
 {
   "metadata": {
     "author": "lynxdarealest",
-    "description": "Extensions cho VBook: Pixiv Novel và Tiểu Bạch TV."
+    "description": "Extensions cho VBook: Pixiv Novel, Tiểu Bạch TV và 18mh."
   },
   "data": [
     {
@@ -25,6 +25,18 @@
       "description": "Tiểu Bạch TV video extension",
       "type": "video",
       "locale": "zh_CN"
+    },
+    {
+      "name": "18mh",
+      "author": "lynxdarealest",
+      "path": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/18mh/plugin.zip",
+      "version": 4,
+      "source": "https://18mh.net/novel",
+      "icon": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/18mh/icon.png",
+      "description": "Đọc truyện trên 18mh.net",
+      "type": "chinese_novel",
+      "locale": "zh_CN",
+      "tag": "nsfw"
     }
   ]
 }

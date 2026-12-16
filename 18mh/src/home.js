@@ -1,0 +1,7 @@
+function execute() {
+    return Response.success([
+        { title: '全部小说', input: '/novel/all', script: 'gen.js' },
+        { title: '热门小说', input: '/novel/hot', script: 'gen.js' },
+        { title: '最新上架', input: '/novel/last_published', script: 'gen.js' }
+    ]);
+}
