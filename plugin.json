@@ -5,17 +5,6 @@
   },
   "data": [
     {
-      "name": "Pixiv Novel",
-      "author": "lynxdarealest",
-      "path": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/pixiv-novel/plugin.zip",
-      "version": 1,
-      "source": "https://www.pixiv.net/novel",
-      "icon": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/pixiv-novel/icon.png",
-      "description": "Extension làm bởi Lynx. Yêu cầu đăng nhập trước khi dùng: https://accounts.pixiv.net/login?lang=en",
-      "type": "chinese_novel",
-      "locale": "zh_CN"
-    },
-    {
       "name": "Tiểu Bạch TV",
       "author": "lynxdarealest",
       "path": "https://raw.githubusercontent.com/lynxdarealest/vbook-ext/main/ti%E1%BB%83u%20b%E1%BA%A1ch%20tv/plugin.zip",
